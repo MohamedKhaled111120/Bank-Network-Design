@@ -1,0 +1,10 @@
+*****Configuration Steps******
+1- Basic settings ao all devices + ssh on routers and L3 Switches
+2- Vlans assignment plus all access and trunk ports
+3- Switchport security to all L2 Switches
+4- Subnetting and IP Addressing 
+5- OSPF on routers and L3 Switches
+6- Static IP address to all Server Room Devices
+7- DHCP server device configuration
+8- Inter Vlan routing on on L3 switches plus ip dhcp helper addressess
+9- wirless ne  
